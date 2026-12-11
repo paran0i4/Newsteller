@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>assert(alexis) — Newsletter de Alexis</title>
+<meta name="description" content="Newsletter de Alexis sobre QA, automatización de pruebas y carrera en tech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0C0F0E}
+a{color:#E6E8E3}a:hover{color:#ffffff}
+::selection{background:#4ADE80;color:#0C0F0E}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #0C0F0E; color: #E6E8E3; font-family: 'JetBrains Mono', monospace; font-size: 15px; line-height: 1.6">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 32px">
+
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 0; border-bottom: 1px solid #252B28">
+<a href="#top" style="text-decoration: none; font-weight: 700; font-size: 16px"><span style="color: #4ADE80">alexis@qa</span><span style="color: #9BA39A">:~$</span> assert(alexis)</a>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 14px">
+<a href="#temas" style="text-decoration: none; color: #9BA39A">./temas</a>
+<a href="#about" style="text-decoration: none; color: #9BA39A">./sobre-mi</a>
+<a href="#subscribe" style="text-decoration: none; color: #0C0F0E; background: #4ADE80; padding: 10px 16px; border-radius: 4px; font-weight: 700">suscribirme →</a>
+</div>
+</nav>
+
+<section id="top" style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding: 96px 0 80px">
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 13px; color: #9BA39A; letter-spacing: 0.08em">// NEWSLETTER · QA · AUTOMATIZACIÓN · CARRERA</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 68px); line-height: 1.02; letter-spacing: -0.03em">Automatizo pruebas.<br><span style="color: #4ADE80">Escribo sobre lo que se rompe.</span></h1>
+<p style="margin: 0; max-width: 560px; color: #B8BFB6; font-size: 16px">Notas desde el día a día de un QA Automation Engineer: Selenium, Playwright, Cypress, pruebas de API y lo que nadie te cuenta de trabajar remoto en tech desde Veracruz.</p>
+<form id="subscribe" style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 520px; margin-top: 8px">
+<label for="hero-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Correo electrónico</label>
+<input id="hero-email" type="email" placeholder="tu@correo.com" style="flex: 1 1 240px; min-width: 0; height: 48px; box-sizing: border-box; padding: 0 16px; background: #141917; border: 1px solid #333B37; border-radius: 4px; color: #E6E8E3; font-family: inherit; font-size: 15px">
+<button type="submit" style="height: 48px; padding: 0 22px; border: 0; border-radius: 4px; background: #4ADE80; color: #0C0F0E; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">$ subscribe</button>
+</form>
+<div style="font-size: 13px; color: #9BA39A">Gratis · un correo cada dos semanas · te das de baja con un clic</div>
+</div>
+
+<div style="flex: 1 1 380px; min-width: 0; background: #141917; border: 1px solid #252B28; border-radius: 8px; overflow: hidden">
+<div style="display: flex; gap: 8px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #252B28">
+<span style="width: 12px; height: 12px; border-radius: 50%; background: #3A423E"></span>
+<span style="width: 12px; height: 12px; border-radius: 50%; background: #3A423E"></span>
+<span style="width: 12px; height: 12px; border-radius: 50%; background: #3A423E"></span>
+<span style="margin-left: 8px; font-size: 12px; color: #9BA39A">alexis.spec.ts</span>
+</div>
+<pre style="margin: 0; padding: 20px; font-family: inherit; font-size: 13.5px; line-height: 1.75; white-space: pre-wrap; color: #B8BFB6"><span style="color: #9BA39A">$ npx playwright test alexis.spec.ts</span>
+
+Running 4 tests using 1 worker
+
+  <span style="color: #4ADE80">✓</span> escribe automatización mantenible
+  <span style="color: #4ADE80">✓</span> prueba APIs con Postman y Bruno
+  <span style="color: #4ADE80">✓</span> trabaja remoto desde Agua Dulce, Ver.
+  <span style="color: #FBBF24">◌</span> publica el newsletter <span style="color: #FBBF24">(pending)</span>
+
+<span style="color: #4ADE80">3 passed</span>, <span style="color: #FBBF24">1 pending</span> — <span style="color: #E6E8E3">suscríbete para verlo pasar</span><span style="color: #4ADE80">▌</span></pre>
+</div>
+</section>
+
+<section id="temas" style="padding: 72px 0; border-top: 1px solid #252B28">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 32px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; letter-spacing: -0.02em">Lo que viene</h2>
+<span style="font-size: 13px; color: #9BA39A">$ git log --oneline drafts/</span>
+</div>
+<div style="display: flex; flex-direction: column">
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; padding: 20px 0; border-bottom: 1px dashed #2C3330">
+<span style="width: 72px; color: #4ADE80; font-size: 13px">a3f9c21</span>
+<span style="flex: 999 1 360px; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; color: #E6E8E3">Selenium vs Playwright: lo que de verdad cambia en el día a día</span>
+<span style="font-size: 12px; color: #9BA39A; border: 1px solid #333B37; border-radius: 999px; padding: 2px 10px">herramientas</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; padding: 20px 0; border-bottom: 1px dashed #2C3330">
+<span style="width: 72px; color: #4ADE80; font-size: 13px">7be04d8</span>
+<span style="flex: 999 1 360px; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; color: #E6E8E3">Migrar casos de prueba de una herramienta legacy a Selenium sin perder la cabeza</span>
+<span style="font-size: 12px; color: #9BA39A; border: 1px solid #333B37; border-radius: 999px; padding: 2px 10px">migración</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; padding: 20px 0; border-bottom: 1px dashed #2C3330">
+<span style="width: 72px; color: #4ADE80; font-size: 13px">c51e2a0</span>
+<span style="flex: 999 1 360px; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; color: #E6E8E3">Tests en lenguaje natural: lo que aprendí usando TestRigor</span>
+<span style="font-size: 12px; color: #9BA39A; border: 1px solid #333B37; border-radius: 999px; padding: 2px 10px">no-code</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; padding: 20px 0; border-bottom: 1px dashed #2C3330">
+<span style="width: 72px; color: #4ADE80; font-size: 13px">19d7f63</span>
+<span style="flex: 999 1 360px; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; color: #E6E8E3">Flaky tests: cómo cazarlos antes de que te cacen</span>
+<span style="font-size: 12px; color: #9BA39A; border: 1px solid #333B37; border-radius: 999px; padding: 2px 10px">estabilidad</span>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; padding: 20px 0; border-bottom: 1px dashed #2C3330">
+<span style="width: 72px; color: #4ADE80; font-size: 13px">e88b4f1</span>
+<span style="flex: 999 1 360px; min-width: 0; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; color: #E6E8E3">QA remoto desde Veracruz: rutina, herramientas y aprendizajes</span>
+<span style="font-size: 12px; color: #9BA39A; border: 1px solid #333B37; border-radius: 999px; padding: 2px 10px">carrera</span>
+</div>
+
+</div>
+</section>
+
+<section id="about" style="display: flex; flex-wrap: wrap; gap: 56px; padding: 72px 0; border-top: 1px solid #252B28">
+<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; letter-spacing: -0.02em">Sobre mí</h2>
+<p style="margin: 0; color: #B8BFB6">Soy Alexis, QA Automation Engineer. Trabajo remoto desde Agua Dulce, Veracruz, construyendo suites de pruebas automatizadas, migrando casos de prueba entre herramientas y probando APIs.</p>
+<p style="margin: 0; color: #B8BFB6">Programo en JavaScript, TypeScript, Python y Java, y armo pipelines de CI/CD básicos para que las pruebas corran solas. Aquí comparto lo que aprendo en el camino, lo que funciona y lo que no.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px">
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">Selenium</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">Playwright</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">Cypress</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">TestRigor</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">Postman</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">Bruno</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">TypeScript</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">JavaScript</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">Python</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">Java</span>
+
+<span style="font-size: 13px; padding: 6px 12px; background: #141917; border: 1px solid #252B28; border-radius: 4px; color: #E6E8E3">CI/CD</span>
+
+</div>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="padding: 24px; background: #141917; border: 1px solid #252B28; border-radius: 8px">
+<div style="font-size: 12px; color: #9BA39A; letter-spacing: 0.08em; margin-bottom: 8px">// FUERA DEL CÓDIGO</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 8px">Ciclismo de montaña</div>
+<p style="margin: 0; color: #B8BFB6; font-size: 14px">Ruedo MTB y organizo carreras con el Club Coliseo Bike AD bajo la marca Oro Negro.</p>
+</div>
+<div style="padding: 24px; background: #141917; border: 1px solid #252B28; border-radius: 8px">
+<div style="font-size: 12px; color: #9BA39A; letter-spacing: 0.08em; margin-bottom: 8px">// TAMBIÉN</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 8px">Fotografía y streaming</div>
+<p style="margin: 0; color: #B8BFB6; font-size: 14px">Aprendiendo a contar historias con cámara, de las carreras y más allá.</p>
+</div>
+</div>
+</section>
+
+<section style="margin: 24px 0 72px; padding: 48px; background: #141917; border: 1px solid #252B28; border-radius: 8px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="flex: 999 1 360px; min-width: 0">
+<div style="font-size: 13px; color: #4ADE80; margin-bottom: 8px">$ ./subscribe.sh</div>
+<h2 style="margin: 0 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 32px; letter-spacing: -0.02em">Recibe el próximo número</h2>
+<p style="margin: 0; color: #B8BFB6">Sin spam. Solo QA, automatización y carrera en tech.</p>
+</div>
+<form style="flex: 1 1 380px; min-width: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<label for="footer-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Correo electrónico</label>
+<input id="footer-email" type="email" placeholder="tu@correo.com" style="flex: 1 1 220px; min-width: 0; height: 48px; box-sizing: border-box; padding: 0 16px; background: #0C0F0E; border: 1px solid #333B37; border-radius: 4px; color: #E6E8E3; font-family: inherit; font-size: 15px">
+<button type="submit" style="height: 48px; padding: 0 22px; border: 0; border-radius: 4px; background: #4ADE80; color: #0C0F0E; font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer">$ subscribe</button>
+</form>
+</section>
+
+<footer style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 24px 0 40px; border-top: 1px solid #252B28; font-size: 13px; color: #9BA39A">
+<span>© 2026 Alexis · hecho con café y asserts</span>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<a href="#" style="color: #9BA39A">[TU LINKEDIN]</a>
+<a href="#" style="color: #9BA39A">[TU GITHUB]</a>
+<a href="#" style="color: #9BA39A">[TU SUBSTACK]</a>
+</div>
+</footer>
+
+</div>
+</div>
+</body>
+</html>
